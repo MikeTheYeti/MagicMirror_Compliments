@@ -1,9 +1,7 @@
 {
   "anytime": [
     "Hey",
-    "You look very pretty.",
-    "Mike is eating keto.\nHe is getting healthy!",
-    "Ride my face!"
+    "You look very pretty."
   ],
   "morning": [
     "Have a good day",
@@ -16,8 +14,7 @@
   ],
   "evening": [
     "Good evening",
-    "Guten Abend",
-    "Mike and Dani should go for a walk"
+    "Guten Abend"
   ],
   "day_sunny": [
     "Sun",
@@ -27,8 +24,7 @@
   "rain": [
     "Don't forget your raincoat.",
     "It's raining.",
-    "When life throws you a rainy day,\nplay in the puddles.",
-    "We always make love when it rains."
+    "When life throws you a rainy day,\nplay in the puddles."
   ],
   "day_cloudy": [
     "It is cloudy out there",
@@ -46,7 +42,7 @@
     "Clear night to see the stars"
   ],
   "night_rain": [
-    "and the rain rain rain\nncame down down down",
+    "and the rain rain rain\ncame down down down",
     "rain tonight"
   ],
   "night_showers": [
